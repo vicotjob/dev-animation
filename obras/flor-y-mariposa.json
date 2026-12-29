@@ -1,0 +1,48 @@
+{
+  "slug": "flor-y-mariposa",
+  "url": "https://galeriavertice.mx/products/flor-y-mariposa",
+  "artista": "Julio Mancilla",
+  "titulo": "Flor y mariposa",
+  "tecnica": "Tinta china y hoja de oro sobre papel",
+  "medidas": "20 × 15 cm",
+  "edicion": "Pieza única",
+  "imagen": { "archivo": "obras/flor-y-mariposa/obra.jpg", "ancho": 2814, "alto": 2449 },
+  "escenas": [
+    {
+      "texto": "Mira bien sus *ojos*.",
+      "segundos": 2.4,
+      "foco": { "x": 36.6, "y": 41 },
+      "ancho": 27
+    },
+    {
+      "texto": "Son dos *flores*.",
+      "segundos": 2.6,
+      "foco": { "x": 36.6, "y": 40 },
+      "ancho": 18,
+      "marca": { "x": 36.6, "y": 39.7, "rx": 3.9, "ry": 2.9 }
+    },
+    {
+      "texto": "Hay *hoja de oro* en la mariposa.",
+      "segundos": 3.2,
+      "foco": { "x": 63.4, "y": 38 },
+      "ancho": 28,
+      "marca": { "x": 63.4, "y": 36.8, "rx": 11.2, "ry": 10 }
+    },
+    {
+      "texto": "Y también en la *flor*.",
+      "segundos": 2.6,
+      "foco": { "x": 68, "y": 57 },
+      "ancho": 26,
+      "marca": { "x": 68.9, "y": 56.6, "rx": 7.8, "ry": 8.2 }
+    },
+    {
+      "texto": "La firma *Julio Mancilla*.",
+      "segundos": 2.6,
+      "foco": { "x": 70, "y": 66 },
+      "ancho": 18,
+      "marca": { "x": 70.9, "y": 67.5, "rx": 4, "ry": 4.6 }
+    }
+  ],
+  "revelacion": { "texto": "Todo cabe en un dibujo de *20 × 15 cm*.", "segundos": 3.6 },
+  "cierre": { "llamada": "Conócela en galeriavertice.mx", "segundos": 4.6 }
+}

@@ -1,0 +1,9 @@
+node_modules/
+salida/
+revision/
+.remotion/
+
+.DS_Store
+Thumbs.db
+*.log
+.env*
