@@ -4,7 +4,7 @@ Videos verticales de obras de galeriavertice.mx, hechos con [Remotion](https://w
 
 ## Primera vez
 
-1. Clona este repositorio con [GitHub Desktop](https://desktop.github.com): **Code > Open with GitHub Desktop**.
+1. [Descarga el ZIP](https://github.com/vicotjob/dev-animation/archive/refs/heads/main.zip), descomprímelo y cambia el nombre de la carpeta a `dev-animation`.
 2. Node.js 20 o más reciente (`node -v` para comprobarlo).
 3. En Windows, doble clic en `instalar.cmd`. En macOS (15 o más reciente), `npm install` en una terminal.
 
